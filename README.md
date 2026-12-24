@@ -3,7 +3,7 @@
 ## Setup
 
 - First uninstall/remove any apache packages or directories.
-- Run [Server setup script](https://github.com/Samuell1/octobercms-deploy/blob/master/ServerSetup.sh) to install all packages needed.
+- Run [Server setup script](https://github.com/samuelpatro/octobercms-deploy/blob/master/ServerSetup.sh) to install all packages needed.
 
 ## Deployment to AWS Instances with AWS CodeDeploy
 
